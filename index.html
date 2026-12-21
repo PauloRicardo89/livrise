@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Livrise Soluções Financeiras | Revisão de contratos, juros abusivos e compra de carro financiado</title>
+  <meta name="description" content="A Livrise analisa contratos de financiamento, empréstimo, cartão e crédito rural, identifica juros e cobranças abusivas e busca a redução da sua dívida. Também compramos seu carro financiado. Primeira análise gratuita.">
+  <meta name="theme-color" content="#01291C">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Livrise Soluções Financeiras">
+  <meta property="og:description" content="Revisão de contratos bancários e defesa contra juros abusivos para pessoas, empresas e produtores rurais.">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon-180.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // abertura: só na primeira visita e só para quem não pediu menos animação
+    try {
+      if (localStorage.getItem('livrise-abertura') || matchMedia('(prefers-reduced-motion: reduce)').matches)
+        document.documentElement.classList.add('sem-abertura');
+    } catch (e) {}
+  </script>
+</head>
+<body>
+
+<!-- ============ ABERTURA (só na primeira visita) ============ -->
+<div id="abertura" class="abertura" aria-hidden="true">
+  <svg class="abertura__marca" viewBox="12.51 -20.83 383.97 155.63" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <mask id="abertura-traco" maskUnits="userSpaceOnUse" x="0" y="-40" width="420" height="200">
+        <path class="abertura__traco" d="M127.6 37.3 L129.5 43 L145 90 L188.5 -12.8 L190.1 -16.5" pathLength="1"
+              fill="none" stroke="#fff" stroke-width="20" stroke-linejoin="round"/>
+      </mask>
+    </defs>
+    <g class="abertura__nome"><path fill="#F3EEE4" transform="translate(18 90) scale(1.24207 1)" d="M17.458-46.698L17.458-46.698L17.458-7.310Q17.458-5.160 17.888-4.042Q18.318-2.924 19.522-2.580Q20.726-2.236 23.048-2.236L23.048-2.236L28.208-2.236Q34.314-2.236 38.528-5.676Q42.742-9.116 44.118-14.792L44.118-14.792Q44.204-15.050 44.634-14.964Q45.064-14.878 45.064-14.620L45.064-14.620Q44.806-11.954 44.548-8.213Q44.290-4.472 44.290-1.290L44.290-1.290Q44.290 0 43 0L43 0L2.752 0Q2.580 0 2.580-0.516Q2.580-1.032 2.752-1.032L2.752-1.032Q5.504-1.032 6.923-1.462Q8.342-1.892 8.815-3.182Q9.288-4.472 9.288-6.966L9.288-6.966L9.288-46.784Q9.288-49.278 8.815-50.525Q8.342-51.772 6.923-52.245Q5.504-52.718 2.752-52.718L2.752-52.718Q2.580-52.718 2.580-53.234Q2.580-53.750 2.752-53.750L2.752-53.750Q4.816-53.750 7.568-53.621Q10.320-53.492 13.330-53.492L13.330-53.492Q16.512-53.492 19.221-53.621Q21.930-53.750 23.994-53.750L23.994-53.750Q24.252-53.750 24.252-53.234Q24.252-52.718 23.994-52.718L23.994-52.718Q21.242-52.718 19.823-52.245Q18.404-51.772 17.931-50.482Q17.458-49.192 17.458-46.698ZM65.188-46.612L65.188-6.966Q65.188-4.472 65.661-3.182Q66.134-1.892 67.510-1.462Q68.886-1.032 71.724-1.032L71.724-1.032Q71.982-1.032 71.982-0.516Q71.982 0 71.724 0L71.724 0Q69.574 0 66.908-0.086Q64.242-0.172 60.974-0.172L60.974-0.172Q57.964-0.172 55.212-0.086Q52.460 0 50.310 0L50.310 0Q50.052 0 50.052-0.516Q50.052-1.032 50.310-1.032L50.310-1.032Q53.062-1.032 54.524-1.462Q55.986-1.892 56.459-3.182Q56.932-4.472 56.932-6.966L56.932-6.966L56.932-46.784Q56.932-49.278 56.459-50.525Q55.986-51.772 54.524-52.245Q53.062-52.718 50.310-52.718L50.310-52.718Q50.052-52.718 50.052-53.234Q50.052-53.750 50.310-53.750L50.310-53.750Q52.460-53.750 55.212-53.621Q57.964-53.492 60.974-53.492L60.974-53.492Q64.242-53.492 66.951-53.621Q69.660-53.750 71.724-53.750L71.724-53.750Q71.982-53.750 71.982-53.234Q71.982-52.718 71.724-52.718L71.724-52.718Q68.972-52.718 67.553-52.202Q66.134-51.686 65.661-50.396Q65.188-49.106 65.188-46.612L65.188-46.612Z"/><path fill="#F3EEE4" transform="translate(183 90) scale(1.15050 1)" d="M46.268 0L46.268 0Q44.978 0 41.968-3.268Q38.958-6.536 34.701-12.685Q30.444-18.834 25.198-27.348L25.198-27.348L32.078-29.412Q39.044-19.006 43.989-12.771Q48.934-6.536 52.761-3.784Q56.588-1.032 60.114-1.032L60.114-1.032Q60.286-1.032 60.286-0.516Q60.286 0 60.114 0L60.114 0Q54.696 0 51.299 0Q47.902 0 46.268 0ZM26.746-54.008L26.746-54.008Q34.228-54.008 38.313-51.041Q42.398-48.074 42.398-42.914L42.398-42.914Q42.398-38.012 39.603-34.142Q36.808-30.272 32.379-28.122Q27.950-25.972 22.876-25.972L22.876-25.972Q21.844-25.972 20.640-26.015Q19.436-26.058 18.490-26.144L18.490-26.144L18.490-6.966Q18.490-4.472 18.920-3.182Q19.350-1.892 20.769-1.462Q22.188-1.032 24.940-1.032L24.940-1.032Q25.198-1.032 25.198-0.516Q25.198 0 24.940 0L24.940 0Q22.790 0 20.124-0.086Q17.458-0.172 14.276-0.172L14.276-0.172Q11.266-0.172 8.514-0.086Q5.762 0 3.612 0L3.612 0Q3.354 0 3.354-0.516Q3.354-1.032 3.612-1.032L3.612-1.032Q6.450-1.032 7.826-1.462Q9.202-1.892 9.718-3.182Q10.234-4.472 10.234-6.966L10.234-6.966L10.234-46.784Q10.234-49.278 9.761-50.525Q9.288-51.772 7.912-52.245Q6.536-52.718 3.698-52.718L3.698-52.718Q3.526-52.718 3.526-53.234Q3.526-53.750 3.698-53.750L3.698-53.750Q5.848-53.750 8.557-53.621Q11.266-53.492 14.276-53.492L14.276-53.492Q17.028-53.492 20.468-53.750Q23.908-54.008 26.746-54.008ZM33.884-39.904L33.884-39.904Q33.884-44.892 32.723-47.601Q31.562-50.310 29.498-51.342Q27.434-52.374 24.682-52.374L24.682-52.374Q21.328-52.374 19.909-51.127Q18.490-49.880 18.490-46.612L18.490-46.612L18.490-28.466Q19.694-28.294 21.070-28.208Q22.446-28.122 23.478-28.122L23.478-28.122Q29.240-28.122 31.562-31.003Q33.884-33.884 33.884-39.904ZM77.916-46.612L77.916-6.966Q77.916-4.472 78.389-3.182Q78.862-1.892 80.238-1.462Q81.614-1.032 84.452-1.032L84.452-1.032Q84.710-1.032 84.710-0.516Q84.710 0 84.452 0L84.452 0Q82.302 0 79.636-0.086Q76.970-0.172 73.702-0.172L73.702-0.172Q70.692-0.172 67.940-0.086Q65.188 0 63.038 0L63.038 0Q62.780 0 62.780-0.516Q62.780-1.032 63.038-1.032L63.038-1.032Q65.790-1.032 67.252-1.462Q68.714-1.892 69.187-3.182Q69.660-4.472 69.660-6.966L69.660-6.966L69.660-46.784Q69.660-49.278 69.187-50.525Q68.714-51.772 67.252-52.245Q65.790-52.718 63.038-52.718L63.038-52.718Q62.780-52.718 62.780-53.234Q62.780-53.750 63.038-53.750L63.038-53.750Q65.188-53.750 67.940-53.621Q70.692-53.492 73.702-53.492L73.702-53.492Q76.970-53.492 79.679-53.621Q82.388-53.750 84.452-53.750L84.452-53.750Q84.710-53.750 84.710-53.234Q84.710-52.718 84.452-52.718L84.452-52.718Q81.700-52.718 80.281-52.202Q78.862-51.686 78.389-50.396Q77.916-49.106 77.916-46.612L77.916-46.612ZM102.512-44.548L102.512-44.548Q102.512-41.194 104.232-38.743Q105.952-36.292 108.661-34.314Q111.370-32.336 114.380-30.444L114.380-30.444Q117.648-28.466 120.615-26.230Q123.582-23.994 125.517-21.113Q127.452-18.232 127.452-14.104L127.452-14.104Q127.452-9.632 125.130-6.235Q122.808-2.838 118.723-0.903Q114.638 1.032 109.134 1.032L109.134 1.032Q106.812 1.032 104.275 0.602Q101.738 0.172 99.545-0.602Q97.352-1.376 95.976-2.236L95.976-2.236Q95.632-2.494 95.417-2.838Q95.202-3.182 95.116-3.870L95.116-3.870L94.600-16.856Q94.514-17.286 94.987-17.329Q95.460-17.372 95.546-17.028L95.546-17.028Q96.578-14.448 97.997-11.567Q99.416-8.686 101.308-6.278Q103.200-3.870 105.651-2.365Q108.102-0.860 111.284-0.860L111.284-0.860Q113.520-0.860 115.498-1.634Q117.476-2.408 118.766-4.343Q120.056-6.278 120.056-9.632L120.056-9.632Q120.056-13.674 118.207-16.555Q116.358-19.436 113.520-21.586Q110.682-23.736 107.586-25.628L107.586-25.628Q104.576-27.606 101.824-29.670Q99.072-31.734 97.309-34.443Q95.546-37.152 95.546-41.022L95.546-41.022Q95.546-45.752 98.126-48.762Q100.706-51.772 104.705-53.234Q108.704-54.696 112.918-54.696L112.918-54.696Q115.756-54.696 118.680-54.180Q121.604-53.664 123.668-52.718L123.668-52.718Q124.442-52.460 124.700-52.030Q124.958-51.600 124.958-51.084L124.958-51.084L125.130-39.474Q125.130-39.130 124.743-39.044Q124.356-38.958 124.184-39.216L124.184-39.216Q123.754-40.506 122.894-42.785Q122.034-45.064 120.486-47.386Q118.938-49.708 116.616-51.342Q114.294-52.976 110.940-52.976L110.940-52.976Q108.360-52.976 106.468-51.944Q104.576-50.912 103.544-49.063Q102.512-47.214 102.512-44.548ZM172.946 0L172.946 0L135.622 0Q135.364 0 135.364-0.516Q135.364-1.032 135.622-1.032L135.622-1.032Q138.460-1.032 139.836-1.462Q141.212-1.892 141.685-3.182Q142.158-4.472 142.158-6.966L142.158-6.966L142.158-46.784Q142.158-49.278 141.685-50.525Q141.212-51.772 139.836-52.245Q138.460-52.718 135.622-52.718L135.622-52.718Q135.364-52.718 135.364-53.234Q135.364-53.750 135.622-53.750L135.622-53.750L171.398-53.750Q172.258-53.750 172.258-52.976L172.258-52.976L172.430-41.796Q172.430-41.624 172.000-41.581Q171.570-41.538 171.398-41.796L171.398-41.796Q170.452-46.698 167.442-49.106Q164.432-51.514 159.530-51.514L159.530-51.514L156.004-51.514Q153.854-51.514 152.607-51.041Q151.360-50.568 150.844-49.493Q150.328-48.418 150.328-46.612L150.328-46.612L150.328-7.310Q150.328-5.504 150.801-4.343Q151.274-3.182 152.306-2.709Q153.338-2.236 155.230-2.236L155.230-2.236L159.444-2.236Q165.292-2.236 168.904-5.031Q172.516-7.826 174.064-13.330L174.064-13.330Q174.150-13.588 174.623-13.502Q175.096-13.416 175.096-13.244L175.096-13.244Q174.752-10.836 174.494-7.482Q174.236-4.128 174.236-1.290L174.236-1.290Q174.236 0 172.946 0ZM168.130-19.436L168.130-19.436Q168.130-23.048 165.722-24.940Q163.314-26.832 158.498-26.832L158.498-26.832L146.458-26.832L146.458-29.068L158.584-29.068Q163.400-29.068 165.722-30.702Q168.044-32.336 168.044-35.432L168.044-35.432Q168.044-35.690 168.517-35.690Q168.990-35.690 168.990-35.432L168.990-35.432Q168.990-32.680 168.947-31.132Q168.904-29.584 168.904-27.950L168.904-27.950Q168.904-25.886 169.033-23.865Q169.162-21.844 169.162-19.436L169.162-19.436Q169.162-19.264 168.646-19.264Q168.130-19.264 168.130-19.436Z"/></g>
+    <g mask="url(#abertura-traco)"><polygon fill="#CAA362" points="122.906,45.149 136.033,40.774 147.410,69.927 188.541,-12.828 149.707,90.000 140.409,90.000"/></g>
+    <g class="abertura__slogan"><path fill="#CAA362" d="M23.863 124.100L23.863 124.100Q22.863 124.100 21.950 123.794Q21.038 123.487 20.512 123L20.512 123L20.975 122.025Q21.475 122.463 22.250 122.750Q23.025 123.037 23.863 123.037L23.863 123.037Q24.625 123.037 25.100 122.862Q25.575 122.688 25.800 122.381Q26.025 122.075 26.025 121.688L26.025 121.688Q26.025 121.237 25.731 120.963Q25.438 120.688 24.969 120.519Q24.500 120.350 23.938 120.225Q23.375 120.100 22.806 119.931Q22.238 119.763 21.769 119.500Q21.300 119.237 21.012 118.794Q20.725 118.350 20.725 117.650L20.725 117.650Q20.725 116.975 21.081 116.406Q21.438 115.838 22.181 115.494Q22.925 115.150 24.075 115.150L24.075 115.150Q24.837 115.150 25.587 115.350Q26.337 115.550 26.887 115.925L26.887 115.925L26.475 116.925Q25.913 116.550 25.288 116.381Q24.663 116.213 24.075 116.213L24.075 116.213Q23.337 116.213 22.863 116.400Q22.387 116.588 22.169 116.900Q21.950 117.213 21.950 117.600L21.950 117.600Q21.950 118.063 22.244 118.338Q22.538 118.612 23.006 118.775Q23.475 118.938 24.038 119.069Q24.600 119.200 25.169 119.362Q25.738 119.525 26.206 119.787Q26.675 120.050 26.962 120.487Q27.250 120.925 27.250 121.612L27.250 121.612Q27.250 122.275 26.887 122.844Q26.525 123.412 25.769 123.756Q25.012 124.100 23.863 124.100ZM43.872 124.100L43.872 124.100Q42.872 124.100 42.015 123.763Q41.159 123.425 40.534 122.819Q39.909 122.213 39.559 121.400Q39.209 120.588 39.209 119.625L39.209 119.625Q39.209 118.662 39.559 117.850Q39.909 117.037 40.534 116.431Q41.159 115.825 42.009 115.487Q42.859 115.150 43.872 115.150L43.872 115.150Q44.872 115.150 45.715 115.481Q46.559 115.813 47.190 116.419Q47.822 117.025 48.165 117.838Q48.509 118.650 48.509 119.625L48.509 119.625Q48.509 120.600 48.165 121.412Q47.822 122.225 47.190 122.831Q46.559 123.438 45.715 123.769Q44.872 124.100 43.872 124.100ZM43.872 122.987L43.872 122.987Q44.597 122.987 45.215 122.737Q45.834 122.487 46.290 122.031Q46.747 121.575 47.003 120.963Q47.259 120.350 47.259 119.625L47.259 119.625Q47.259 118.900 47.003 118.287Q46.747 117.675 46.290 117.219Q45.834 116.763 45.215 116.513Q44.597 116.263 43.872 116.263L43.872 116.263Q43.134 116.263 42.515 116.513Q41.897 116.763 41.434 117.219Q40.972 117.675 40.715 118.287Q40.459 118.900 40.459 119.625L40.459 119.625Q40.459 120.350 40.715 120.963Q40.972 121.575 41.434 122.031Q41.897 122.487 42.515 122.737Q43.134 122.987 43.872 122.987ZM67.256 124L61.268 124L61.268 115.250L62.518 115.250L62.518 122.912L67.256 122.912L67.256 124ZM83.165 124.100L83.165 124.100Q81.440 124.100 80.453 123.112Q79.465 122.125 79.465 120.225L79.465 120.225L79.465 115.250L80.715 115.250L80.715 120.175Q80.715 121.638 81.359 122.313Q82.003 122.987 83.178 122.987L83.178 122.987Q84.365 122.987 85.009 122.313Q85.653 121.638 85.653 120.175L85.653 120.175L85.653 115.250L86.865 115.250L86.865 120.225Q86.865 122.125 85.884 123.112Q84.903 124.100 83.165 124.100ZM104.187 124.100L104.187 124.100Q103.187 124.100 102.343 123.769Q101.499 123.438 100.881 122.831Q100.262 122.225 99.912 121.412Q99.562 120.600 99.562 119.625L99.562 119.625Q99.562 118.650 99.912 117.838Q100.262 117.025 100.887 116.419Q101.512 115.813 102.356 115.481Q103.199 115.150 104.199 115.150L104.199 115.150Q105.212 115.150 106.068 115.494Q106.924 115.838 107.524 116.513L107.524 116.513L106.712 117.300Q106.212 116.775 105.587 116.519Q104.962 116.263 104.249 116.263L104.249 116.263Q103.512 116.263 102.881 116.513Q102.249 116.763 101.787 117.213Q101.324 117.662 101.068 118.281Q100.812 118.900 100.812 119.625L100.812 119.625Q100.812 120.350 101.068 120.969Q101.324 121.588 101.787 122.037Q102.249 122.487 102.881 122.737Q103.512 122.987 104.249 122.987L104.249 122.987Q104.962 122.987 105.587 122.731Q106.212 122.475 106.712 121.938L106.712 121.938L107.524 122.725Q106.924 123.400 106.068 123.750Q105.212 124.100 104.187 124.100ZM103.799 126.800L103.799 126.800Q103.474 126.800 103.199 126.731Q102.924 126.662 102.687 126.525L102.687 126.525L102.949 125.912Q103.149 126.025 103.356 126.075Q103.562 126.125 103.799 126.125L103.799 126.125Q104.162 126.125 104.331 125.994Q104.499 125.862 104.499 125.625L104.499 125.625Q104.499 125.400 104.331 125.269Q104.162 125.138 103.787 125.138L103.787 125.138L103.449 125.138L103.762 123.912L104.449 123.912L104.262 124.625Q104.799 124.675 105.074 124.963Q105.349 125.250 105.349 125.662L105.349 125.662Q105.349 126.188 104.924 126.494Q104.499 126.800 103.799 126.800ZM123.984 124.100L123.984 124.100Q122.984 124.100 122.127 123.763Q121.271 123.425 120.646 122.819Q120.021 122.213 119.671 121.400Q119.321 120.588 119.321 119.625L119.321 119.625Q119.321 118.662 119.671 117.850Q120.021 117.037 120.646 116.431Q121.271 115.825 122.121 115.487Q122.971 115.150 123.984 115.150L123.984 115.150Q124.984 115.150 125.827 115.481Q126.671 115.813 127.302 116.419Q127.934 117.025 128.277 117.838Q128.621 118.650 128.621 119.625L128.621 119.625Q128.621 120.600 128.277 121.412Q127.934 122.225 127.302 122.831Q126.671 123.438 125.827 123.769Q124.984 124.100 123.984 124.100ZM123.984 122.987L123.984 122.987Q124.709 122.987 125.327 122.737Q125.946 122.487 126.402 122.031Q126.859 121.575 127.115 120.963Q127.371 120.350 127.371 119.625L127.371 119.625Q127.371 118.900 127.115 118.287Q126.859 117.675 126.402 117.219Q125.946 116.763 125.327 116.513Q124.709 116.263 123.984 116.263L123.984 116.263Q123.246 116.263 122.627 116.513Q122.009 116.763 121.546 117.219Q121.084 117.675 120.827 118.287Q120.571 118.900 120.571 119.625L120.571 119.625Q120.571 120.350 120.827 120.963Q121.084 121.575 121.546 122.031Q122.009 122.487 122.627 122.737Q123.246 122.987 123.984 122.987ZM124.959 114.563L124.959 114.563Q124.621 114.563 124.365 114.425Q124.109 114.287 123.909 114.112Q123.709 113.938 123.509 113.800Q123.309 113.662 123.084 113.662L123.084 113.662Q122.809 113.662 122.640 113.906Q122.471 114.150 122.459 114.487L122.459 114.487L121.709 114.487Q121.721 113.800 122.071 113.331Q122.421 112.862 123.009 112.862L123.009 112.862Q123.359 112.862 123.615 113Q123.871 113.138 124.071 113.313Q124.271 113.487 124.471 113.625Q124.671 113.763 124.896 113.763L124.896 113.763Q125.171 113.763 125.334 113.519Q125.496 113.275 125.509 112.950L125.509 112.950L126.246 112.950Q126.234 113.625 125.890 114.094Q125.546 114.563 124.959 114.563ZM147.730 124L141.380 124L141.380 115.250L147.555 115.250L147.555 116.338L142.630 116.338L142.630 122.912L147.730 122.912L147.730 124ZM147.018 120.088L142.518 120.088L142.518 119.025L147.018 119.025L147.018 120.088ZM163.152 124.100L163.152 124.100Q162.152 124.100 161.239 123.794Q160.327 123.487 159.802 123L159.802 123L160.264 122.025Q160.764 122.463 161.539 122.750Q162.314 123.037 163.152 123.037L163.152 123.037Q163.914 123.037 164.389 122.862Q164.864 122.688 165.089 122.381Q165.314 122.075 165.314 121.688L165.314 121.688Q165.314 121.237 165.021 120.963Q164.727 120.688 164.258 120.519Q163.789 120.350 163.227 120.225Q162.664 120.100 162.096 119.931Q161.527 119.763 161.058 119.500Q160.589 119.237 160.302 118.794Q160.014 118.350 160.014 117.650L160.014 117.650Q160.014 116.975 160.371 116.406Q160.727 115.838 161.471 115.494Q162.214 115.150 163.364 115.150L163.364 115.150Q164.127 115.150 164.877 115.350Q165.627 115.550 166.177 115.925L166.177 115.925L165.764 116.925Q165.202 116.550 164.577 116.381Q163.952 116.213 163.364 116.213L163.364 116.213Q162.627 116.213 162.152 116.400Q161.677 116.588 161.458 116.900Q161.239 117.213 161.239 117.600L161.239 117.600Q161.239 118.063 161.533 118.338Q161.827 118.612 162.296 118.775Q162.764 118.938 163.327 119.069Q163.889 119.200 164.458 119.362Q165.027 119.525 165.496 119.787Q165.964 120.050 166.252 120.487Q166.539 120.925 166.539 121.612L166.539 121.612Q166.539 122.275 166.177 122.844Q165.814 123.412 165.058 123.756Q164.302 124.100 163.152 124.100ZM194.670 124L193.420 124L193.420 115.250L199.595 115.250L199.595 116.338L194.670 116.338L194.670 124ZM199.058 120.463L194.545 120.463L194.545 119.388L199.058 119.388L199.058 120.463ZM213.455 124L212.205 124L212.205 115.250L213.455 115.250L213.455 124ZM228.176 124L226.926 124L226.926 115.250L227.951 115.250L233.739 122.438L233.201 122.438L233.201 115.250L234.451 115.250L234.451 124L233.426 124L227.639 116.813L228.176 116.813L228.176 124ZM247.886 124L246.598 124L250.561 115.250L251.798 115.250L255.773 124L254.461 124L250.923 115.950L251.423 115.950L247.886 124ZM253.911 121.813L248.286 121.813L248.623 120.813L253.548 120.813L253.911 121.813ZM269.170 124L267.920 124L267.920 115.250L268.945 115.250L274.732 122.438L274.195 122.438L274.195 115.250L275.445 115.250L275.445 124L274.420 124L268.632 116.813L269.170 116.813L269.170 124ZM292.829 124.100L292.829 124.100Q291.829 124.100 290.985 123.769Q290.141 123.438 289.523 122.831Q288.904 122.225 288.554 121.412Q288.204 120.600 288.204 119.625L288.204 119.625Q288.204 118.650 288.554 117.838Q288.904 117.025 289.529 116.419Q290.154 115.813 290.998 115.481Q291.841 115.150 292.841 115.150L292.841 115.150Q293.854 115.150 294.710 115.494Q295.566 115.838 296.166 116.513L296.166 116.513L295.354 117.300Q294.854 116.775 294.229 116.519Q293.604 116.263 292.891 116.263L292.891 116.263Q292.154 116.263 291.523 116.513Q290.891 116.763 290.429 117.213Q289.966 117.662 289.710 118.281Q289.454 118.900 289.454 119.625L289.454 119.625Q289.454 120.350 289.710 120.969Q289.966 121.588 290.429 122.037Q290.891 122.487 291.523 122.737Q292.154 122.987 292.891 122.987L292.891 122.987Q293.604 122.987 294.229 122.731Q294.854 122.475 295.354 121.938L295.354 121.938L296.166 122.725Q295.566 123.400 294.710 123.750Q293.854 124.100 292.829 124.100ZM315.026 124L308.676 124L308.676 115.250L314.851 115.250L314.851 116.338L309.926 116.338L309.926 122.912L315.026 122.912L315.026 124ZM314.313 120.088L309.813 120.088L309.813 119.025L314.313 119.025L314.313 120.088ZM329.147 124L327.897 124L327.897 115.250L329.147 115.250L329.147 124ZM343.869 124L342.619 124L342.619 115.250L346.032 115.250Q347.732 115.250 348.707 116.056Q349.682 116.862 349.682 118.300L349.682 118.300Q349.682 119.250 349.244 119.931Q348.807 120.612 347.994 120.975Q347.182 121.338 346.032 121.338L346.032 121.338L343.307 121.338L343.869 120.763L343.869 124ZM349.832 124L348.469 124L346.244 120.825L347.582 120.825L349.832 124ZM343.869 115.713L343.869 120.888L343.307 120.275L345.994 120.275Q347.194 120.275 347.813 119.756Q348.432 119.237 348.432 118.300L348.432 118.300Q348.432 117.362 347.813 116.850Q347.194 116.338 345.994 116.338L345.994 116.338L343.307 116.338L343.869 115.713ZM362.516 124L361.228 124L365.191 115.250L366.428 115.250L370.403 124L369.091 124L365.553 115.950L366.053 115.950L362.516 124ZM368.541 121.813L362.916 121.813L363.253 120.813L368.178 120.813L368.541 121.813ZM385.100 124.100L385.100 124.100Q384.100 124.100 383.187 123.794Q382.275 123.487 381.750 123L381.750 123L382.212 122.025Q382.712 122.463 383.487 122.750Q384.262 123.037 385.100 123.037L385.100 123.037Q385.862 123.037 386.337 122.862Q386.812 122.688 387.037 122.381Q387.262 122.075 387.262 121.688L387.262 121.688Q387.262 121.237 386.969 120.963Q386.675 120.688 386.206 120.519Q385.737 120.350 385.175 120.225Q384.612 120.100 384.044 119.931Q383.475 119.763 383.006 119.500Q382.537 119.237 382.250 118.794Q381.962 118.350 381.962 117.650L381.962 117.650Q381.962 116.975 382.319 116.406Q382.675 115.838 383.419 115.494Q384.162 115.150 385.312 115.150L385.312 115.150Q386.075 115.150 386.825 115.350Q387.575 115.550 388.125 115.925L388.125 115.925L387.712 116.925Q387.150 116.550 386.525 116.381Q385.900 116.213 385.312 116.213L385.312 116.213Q384.575 116.213 384.100 116.400Q383.625 116.588 383.406 116.900Q383.187 117.213 383.187 117.600L383.187 117.600Q383.187 118.063 383.481 118.338Q383.775 118.612 384.244 118.775Q384.712 118.938 385.275 119.069Q385.837 119.200 386.406 119.362Q386.975 119.525 387.444 119.787Q387.912 120.050 388.200 120.487Q388.487 120.925 388.487 121.612L388.487 121.612Q388.487 122.275 388.125 122.844Q387.762 123.412 387.006 123.756Q386.250 124.100 385.100 124.100Z"/></g>
+  </svg>
+</div>
+
+<!-- visto dourado da marca, reutilizado como ícone em toda a página -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="visto" viewBox="-4 -90 124 192">
+    <polygon points="-2,18 22,10 42.8,63.3 118,-88 47,100 30,100"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <div class="container topo__in">
+    <a href="#topo" class="topo__logo" aria-label="Livrise — início">
+      <img src="assets/img/livrise-logo.svg" alt="Livrise" width="150" height="47">
+    </a>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#compramos-seu-carro">Compramos seu carro</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#contato" class="btn btn--sm">Análise gratuita</a>
+    </nav>
+    <button class="menu-btn" id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- ============ ABERTURA ============ -->
+  <section class="hero">
+    <div class="container hero__in">
+      <div class="hero__txt">
+        <p class="eyebrow">Revisão de contratos e juros abusivos</p>
+        <h1>Seu contrato pode estar cobrando mais do que deveria.</h1>
+        <p class="lead">A Livrise analisa financiamentos, empréstimos, cartões e crédito rural, identifica juros e cobranças abusivas e busca reduzir a sua dívida, por negociação com o banco ou, quando necessário, pela via judicial.</p>
+        <div class="hero__ctas">
+          <a href="#contato" class="btn">Solicitar análise gratuita</a>
+          <a href="#servicos" class="btn btn--ghost">Ver serviços</a>
+        </div>
+      </div>
+
+      <aside class="plano" aria-label="O que verificamos no seu contrato">
+        <div class="plano__head">
+          <span class="plano__tit">Análise do contrato</span>
+          <span class="plano__tag">O que verificamos</span>
+        </div>
+        <ol class="plano__lista">
+          <li class="ok"><svg><use href="#visto"/></svg><div><b>Taxa de juros</b><small>Comparada à média de mercado divulgada pelo Banco Central</small></div></li>
+          <li class="ok"><svg><use href="#visto"/></svg><div><b>Tarifas e seguros embutidos</b><small>Cobranças que você não escolheu ou não deveria pagar</small></div></li>
+          <li class="ok"><svg><use href="#visto"/></svg><div><b>Encargos de atraso</b><small>Multa, juros de mora e comissões acumuladas</small></div></li>
+          <li class="next"><span class="dot"></span><div><b>Parecer e estratégia</b><small>O caminho mais seguro para o seu caso</small></div></li>
+        </ol>
+      </aside>
+    </div>
+
+    <div class="container">
+      <ul class="selos">
+        <li><svg><use href="#visto"/></svg>Primeira análise gratuita</li>
+        <li><svg><use href="#visto"/></svg>Pessoas, empresas e produtores rurais</li>
+        <li><svg><use href="#visto"/></svg>Atendimento sigiloso</li>
+        <li><svg><use href="#visto"/></svg>Custos combinados por escrito</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ COMPRAMOS SEU CARRO FINANCIADO ============ -->
+  <section class="sec sec--verde carro" id="compramos-seu-carro">
+    <div class="container">
+      <div class="carro__topo">
+        <div class="carro__txt">
+          <p class="eyebrow">Compramos seu carro financiado</p>
+          <h2>O financiamento ficou apertado?<br> A Livrise compra o seu veículo.</h2>
+          <p>Você não vê mais sentido em continuar com um veículo que já desvalorizou muito com a queda do mercado? Com a chegada de novas marcas e a redução dos preços, muitos carros comprados há pouco tempo já valem bem menos do que ainda falta pagar ao banco.</p>
+          <p>A Livrise compra o seu veículo e tira você desse sufoco financeiro.</p>
+          <a href="#contato" class="btn btn--ouro" data-tipo="Vender meu carro financiado">Quero vender meu carro financiado</a>
+        </div>
+
+        <div class="ditado" aria-label="Quem financia um carro paga três">
+          <p class="ditado__intro">Diz o ditado que, no Brasil, quem financia um carro paga por três:</p>
+          <ol class="ditado__lista">
+            <li><span class="ditado__n">1</span><div><b>Um para você</b><small>o carro que está na sua garagem</small></div></li>
+            <li><span class="ditado__n">2</span><div><b>Um para o banco</b><small>os juros de dezenas de parcelas</small></div></li>
+            <li><span class="ditado__n">3</span><div><b>Um para o governo</b><small>os impostos embutidos no preço</small></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVIÇOS ============ -->
+  <section class="sec sec--claro" id="servicos">
+    <div class="container">
+      <header class="sec__head">
+        <p class="eyebrow">Serviços</p>
+        <h2>Em que podemos atuar</h2>
+        <p class="sec__sub">Cada contrato é analisado individualmente. Se não houver irregularidade que justifique a revisão, você fica sabendo logo na análise.</p>
+      </header>
+      <div class="cards cards--3">
+        <article class="card">
+          <h3>Financiamento de veículos</h3>
+          <p>Revisão de juros, tarifas, seguros e encargos do financiamento, buscando reduzir o saldo devedor e o valor das parcelas.</p>
+        </article>
+        <article class="card">
+          <h3>Defesa em busca e apreensão</h3>
+          <p>Orientação e defesa quando o banco pede a retomada do veículo, verificando irregularidades no contrato e na cobrança.</p>
+        </article>
+        <article class="card">
+          <h3>Cartão de crédito e cheque especial</h3>
+          <p>Análise de faturas e contratos de crédito rotativo, onde costumam estar as taxas mais altas e a cobrança de juros sobre juros.</p>
+        </article>
+        <article class="card">
+          <h3>Empréstimos e consignados</h3>
+          <p>Revisão de empréstimo pessoal, consignado e CDC: taxa contratada, seguros vinculados e cobranças indevidas.</p>
+        </article>
+        <article class="card">
+          <h3>Crédito rural e agronegócio</h3>
+          <p>Análise de cédulas de crédito rural e financiamentos do produtor, com atenção às regras próprias do crédito rural.</p>
+        </article>
+        <article class="card">
+          <h3>Dívidas de empresas</h3>
+          <p>Revisão de capital de giro, conta garantida e empréstimos empresariais, com apoio na reestruturação das dívidas bancárias.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMO FUNCIONA ============ -->
+  <section class="sec" id="como-funciona">
+    <div class="container">
+      <header class="sec__head">
+        <p class="eyebrow">Como funciona</p>
+        <h2>Do contrato à solução, em quatro etapas</h2>
+        <p class="sec__sub">Você acompanha cada etapa e nada é feito sem a sua autorização.</p>
+      </header>
+      <ol class="passos">
+        <li>
+          <span class="passos__n">01</span>
+          <h3>Análise gratuita</h3>
+          <p>Você conta a sua situação e envia o contrato ou os extratos. Fazemos uma primeira avaliação, sem custo e sem compromisso.</p>
+        </li>
+        <li>
+          <span class="passos__n">02</span>
+          <h3>Cálculo técnico</h3>
+          <p>Recalculamos a dívida e comparamos o que foi cobrado com o que seria devido, identificando cada irregularidade.</p>
+        </li>
+        <li>
+          <span class="passos__n">03</span>
+          <h3>Estratégia</h3>
+          <p>Definimos com você o melhor caminho: negociação direta com o banco ou ação revisional na Justiça.</p>
+        </li>
+        <li>
+          <span class="passos__n">04</span>
+          <h3>Acompanhamento</h3>
+          <p>Seguimos ao seu lado até o acordo ou a decisão final, com informações claras em cada fase.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ JUROS ABUSIVOS ============ -->
+  <section class="sec sec--verde" id="juros-abusivos">
+    <div class="container sobre">
+      <div class="sobre__txt">
+        <p class="eyebrow">Juros abusivos</p>
+        <h2>Como saber se o seu contrato tem cobranças abusivas?</h2>
+        <p>A Justiça brasileira, seguindo o entendimento do Superior Tribunal de Justiça, considera abusivos os juros que ficam muito acima da taxa média de mercado divulgada pelo Banco Central para o mesmo tipo de operação.</p>
+        <p>Também é comum encontrar tarifas e seguros incluídos sem escolha do cliente. Alguns sinais merecem atenção:</p>
+      </div>
+      <ul class="valores">
+        <li><svg><use href="#visto"/></svg><div><b>A dívida não diminui</b><span>Você paga há meses ou anos e o saldo continua alto.</span></div></li>
+        <li><svg><use href="#visto"/></svg><div><b>Parcelas que pesam demais</b><span>O valor total pago fica muito acima do que foi financiado.</span></div></li>
+        <li><svg><use href="#visto"/></svg><div><b>Seguros e tarifas que você não pediu</b><span>Itens embutidos no contrato sem que houvesse opção de recusar.</span></div></li>
+        <li><svg><use href="#visto"/></svg><div><b>Juros sobre juros no atraso</b><span>Multas e encargos que se acumulam e tornam a dívida impagável.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ SOBRE ============ -->
+  <section class="sec" id="sobre">
+    <div class="container sobre-claro">
+      <header class="sec__head">
+        <p class="eyebrow">Sobre a Livrise</p>
+        <h2>Livre do que é abusivo. Pronto para subir de novo.</h2>
+      </header>
+      <div class="sobre-claro__txt">
+        <p>O nome Livrise une <em>livre</em> e <em>rise</em>, “subir” em inglês. É isso que buscamos para cada cliente: deixar de pagar o que não é devido e recuperar o equilíbrio financeiro.</p>
+        <p>Trabalhamos com análise técnica, linguagem clara e honestidade. Se o seu contrato não tiver irregularidades que justifiquem a revisão, você vai ouvir isso da gente antes de gastar qualquer valor.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DÚVIDAS ============ -->
+  <section class="sec sec--claro" id="duvidas">
+    <div class="container estreito">
+      <header class="sec__head">
+        <p class="eyebrow">Dúvidas frequentes</p>
+        <h2>Perguntas que sempre recebemos</h2>
+      </header>
+      <div class="faq">
+        <details>
+          <summary>Preciso estar com as parcelas atrasadas para revisar o contrato?</summary>
+          <p>Não. Contratos em dia também podem ser revisados. Muitas vezes é melhor agir antes do atraso, quando há mais opções de negociação.</p>
+        </details>
+        <details>
+          <summary>Posso perder meu carro durante a revisão?</summary>
+          <p>Depende da situação de cada contrato. A revisão, por si só, não impede que o banco cobre parcelas em atraso. Por isso avaliamos os riscos com você antes de qualquer decisão e orientamos o caminho mais seguro.</p>
+        </details>
+        <details>
+          <summary>Vocês compram carro que ainda está financiado?</summary>
+          <p>Sim, esse é justamente o serviço. Fale com a gente e avaliamos o seu caso.</p>
+        </details>
+        <details>
+          <summary>Eu recebo algum valor pelo carro?</summary>
+          <!-- PREENCHER: confirmar a regra da Livrise (se o cliente recebe a diferença, quando houver) -->
+          <p>Depende da avaliação do carro e da situação do financiamento. Na análise apresentamos a proposta completa, por escrito, antes de qualquer decisão.</p>
+        </details>
+        <details>
+          <summary>Contratos já quitados podem ser revistos?</summary>
+          <p>Em muitos casos, sim, dentro do prazo previsto em lei. Na análise verificamos se ainda é possível buscar a devolução de valores cobrados a mais.</p>
+        </details>
+        <details>
+          <summary>Quem cuida da parte judicial?</summary>
+          <!-- PREENCHER: confirmar como a Livrise trabalha com advogados (equipe própria ou escritório parceiro) -->
+          <p>Quando o caso exige ação na Justiça, ele é conduzido por advogados inscritos na OAB, e você é informado de cada etapa do processo.</p>
+        </details>
+        <details>
+          <summary>Quanto custa?</summary>
+          <!-- PREENCHER: confirme como a Livrise cobra (valor fixo, porcentagem sobre o resultado, etc.) -->
+          <p>A primeira análise é gratuita. Se houver um caminho viável, apresentamos a proposta de honorários por escrito antes de qualquer contratação.</p>
+        </details>
+        <details>
+          <summary>A Livrise empresta dinheiro?</summary>
+          <p>Não. A Livrise não é banco nem instituição financeira e não concede empréstimos. Nosso trabalho é analisar contratos e defender os seus interesses diante dos credores.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTATO ============ -->
+  <section class="sec" id="contato">
+    <div class="container contato">
+      <div class="contato__txt">
+        <p class="eyebrow">Análise gratuita</p>
+        <h2>Descubra se o seu contrato tem cobranças abusivas</h2>
+        <p>Preencha os dados ao lado e retornamos pelo WhatsApp para a sua primeira análise, sem custo e sem compromisso.</p>
+        <ul class="contato__info">
+          <!-- PREENCHER: telefone, e-mail, endereço e horário -->
+          <li><span>WhatsApp</span><a href="#" data-whatsapp>(00) 00000-0000</a></li>
+          <li><span>E-mail</span><a href="mailto:contato@livrise.com.br">contato@livrise.com.br</a></li>
+          <li><span>Atendimento</span>Segunda a sexta, das 9h às 18h</li>
+        </ul>
+      </div>
+
+      <form class="form" id="form-contato" novalidate>
+        <div class="campo">
+          <label for="f-nome">Seu nome</label>
+          <input id="f-nome" name="nome" type="text" autocomplete="name" required>
+        </div>
+        <div class="campo">
+          <label for="f-tel">WhatsApp</label>
+          <input id="f-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000" required>
+        </div>
+        <div class="campo-duplo">
+          <div class="campo">
+            <label for="f-perfil">Você é</label>
+            <select id="f-perfil" name="perfil">
+              <option>Pessoa física</option>
+              <option>Empresa</option>
+              <option>Produtor rural</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="f-tipo">Tipo de contrato</label>
+            <select id="f-tipo" name="tipo">
+              <option>Vender meu carro financiado</option>
+              <option>Financiamento de veículo</option>
+              <option>Busca e apreensão</option>
+              <option>Cartão ou cheque especial</option>
+              <option>Empréstimo ou consignado</option>
+              <option>Crédito rural</option>
+              <option>Dívida de empresa</option>
+              <option>Mais de um / outro</option>
+            </select>
+          </div>
+        </div>
+        <div class="campo">
+          <label for="f-msg">Conte brevemente a sua situação <small>(opcional)</small></label>
+          <textarea id="f-msg" name="mensagem" rows="4" placeholder="Ex.: banco, valor financiado, quantas parcelas já pagou, se há atraso"></textarea>
+        </div>
+        <label class="aceite">
+          <input type="checkbox" id="f-aceite" required>
+          <span>Autorizo a Livrise a usar estes dados para entrar em contato comigo, conforme a LGPD.</span>
+        </label>
+        <p class="form__erro" id="form-erro" role="alert" hidden></p>
+        <button type="submit" class="btn btn--full">Solicitar análise pelo WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="container rodape__in">
+    <img src="assets/img/livrise-logo-escuro.svg" alt="Livrise Soluções Financeiras" width="220" height="89" class="rodape__logo">
+    <nav class="rodape__links" aria-label="Rodapé">
+      <a href="#compramos-seu-carro">Compramos seu carro</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#juros-abusivos">Juros abusivos</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+  <div class="container rodape__legal">
+    <!-- PREENCHER: razão social e CNPJ -->
+    <p>© <span id="ano">2026</span> Livrise Soluções Financeiras · CNPJ 00.000.000/0000-00</p>
+    <p>A Livrise não é banco nem instituição financeira e não concede empréstimos. O resultado de cada caso depende da análise do contrato e não pode ser garantido.</p>
+  </div>
+</footer>
+
+<a href="#" class="zap" data-whatsapp aria-label="Falar pelo WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
